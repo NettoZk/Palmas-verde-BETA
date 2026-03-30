@@ -1,0 +1,24 @@
+{
+  "regrasGerais": {
+    "distanciaMinEsquina": 5,
+    "calcadaMinima": {
+      "pequeno": 1.5,
+      "medio": 2.0,
+      "grande": 3.0
+    },
+    "bloquearFrutoGrande": true,
+    "bloquearRaizAgressiva": true
+  },
+  "mensagens": {
+    "semResultados": "Nenhuma espécie encontrada para as condições informadas. Tente ajustar os parâmetros.",
+    "ajudaLargura": "Meça a largura total da calçada, do muro até o meio-fio.",
+    "ajudaRedeEletrica": "Verifique se há fios elétricos passando acima do local de plantio.",
+    "ajudaEsquina": "Considere próximo de esquina até 5 metros de distância."
+  },
+  "contato": {
+    "telefone": "63-3212-7426",
+    "whatsapp": "556332127426",
+    "secretaria": "Secretaria Municipal de Zeladoria Urbana",
+    "mensagemPadrao": "Olá! Gostaria de solicitar informações sobre arborização urbana em Palmas."
+  }
+}
